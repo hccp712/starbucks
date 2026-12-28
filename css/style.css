@@ -1,0 +1,564 @@
+@charset "utf-8";
+
+/* ── 0. 리셋 & 공통 ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, li {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* 공통 버튼 */
+.btn {
+  display: inline-block;
+  padding: 8px 28px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 2px solid #333;
+  color: #333;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  text-decoration: underline;
+}
+
+.btn-dark {
+  border-color: #222;
+  color: #222;
+}
+
+.btn-dark:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+.btn-white {
+  border-color: #fff;
+  color: #fff;
+}
+
+.btn-white:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.btn-green {
+  background-color: #00704a;
+  border-color: #00704a;
+  color: #fff;
+}
+
+.btn-green:hover {
+  background-color: #005a3b;
+}
+
+/* ── 1. 헤더 ── */
+.header {
+  background-color: #f6f5ef;
+  border-top: 2px solid #000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header .inner {
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .logo img {
+  width: 75px;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 100%;
+  padding: 12px 0 0;
+}
+
+.util {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.util a:hover {
+  text-decoration: underline;
+}
+
+.search-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav ul {
+  display: flex;
+  gap: 28px;
+}
+
+.nav a {
+  display: block;
+  padding: 12px 4px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.nav a:hover {
+  background-color: #2c2a29;
+  color: #669900;
+}
+
+/* ── 2. 히어로 ── */
+.hero {
+  background: url('../img/2023_disney2_top_bg.jpg') center/cover no-repeat;
+  height: 640px;
+  overflow: hidden;
+}
+
+.hero .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  width: 360px;
+  text-align: center;
+}
+
+.hero-text img {
+  margin-bottom: 30px;
+}
+
+.hero-drinks {
+  position: relative;
+  width: 680px;
+  height: 100%;
+}
+
+.hero-drinks img {
+  position: absolute;
+}
+
+.hero-drinks .drink1 {
+  top: 70px;
+  left: 30px;
+  width: 220px;
+  z-index: 2;
+}
+
+.hero-drinks .drink2 {
+  top: 40px;
+  left: 240px;
+  width: 210px;
+  z-index: 1;
+}
+
+.hero-drinks .drink3 {
+  bottom: 40px;
+  right: 20px;
+  width: 260px;
+  z-index: 3;
+}
+
+/* ── 3. 공지사항 & 프로모션 ── */
+.notice {
+  display: flex;
+  height: 62px;
+}
+
+.notice-left {
+  width: 50%;
+  background-color: #111;
+  color: #fff;
+}
+
+.notice-left .inner {
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: 0;
+  height: 100%;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notice-left .title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-right: 20px;
+}
+
+.notice-left .desc {
+  flex: 1;
+  font-size: 14px;
+}
+
+.notice-btn img {
+  width: 36px;
+}
+
+.notice-right {
+  width: 50%;
+  background-color: #f6f5ef;
+  color: #333;
+}
+
+.notice-right .inner {
+  max-width: 550px;
+  margin-right: auto;
+  margin-left: 0;
+  height: 100%;
+  padding: 0 20px 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notice-right .title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.promo-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.promo-btn img {
+  width: 36px;
+}
+
+/* ── 4. 스타벅스 리워드 ── */
+.rewards {
+  background-color: #1e3932;
+  color: #fff;
+  padding: 36px 0;
+}
+
+.rewards .inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.rewards-logo img {
+  width: 176px;
+}
+
+.rewards-text {
+  flex: 1;
+}
+
+.rewards-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rewards-top .title {
+  width: 100%;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.rewards-top .desc {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.rewards-top .btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.rewards-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.rewards-bottom .desc {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ── 5. 시즌 원두 (애니버서리 블렌드) ── */
+.season-bean {
+  background: url('../img/2023_autumn_promotion_bg.jpg') center/cover no-repeat;
+  padding: 70px 0;
+}
+
+.season-bean .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.season-bean .img-box {
+  width: 48%;
+  display: flex;
+  justify-content: center;
+}
+
+.season-bean .text-box {
+  width: 48%;
+}
+
+.season-bean .text-box img {
+  margin-bottom: 30px;
+}
+
+/* ── 6. 리저브 ── */
+.reserve {
+  background: url('../img/230811_pc_reserve_bg.jpg') center/cover no-repeat;
+  height: 400px;
+}
+
+.reserve .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reserve .text-box img {
+  margin-bottom: 24px;
+}
+
+.reserve .img-box img {
+  max-height: 360px;
+}
+
+/* ── 7. PICK YOUR FAVORITE ── */
+.favorite {
+  background: url('../img/230921_1_pc_pick_bg.jpg') center/cover fixed no-repeat;
+  padding: 90px 0;
+}
+
+.favorite .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.favorite .text-box {
+  width: 360px;
+  text-align: right;
+}
+
+.favorite .fav-title {
+  margin-left: auto;
+  margin-bottom: 30px;
+}
+
+.favorite .fav-desc {
+  margin-left: auto;
+  margin-bottom: 30px;
+}
+
+.favorite .img-box {
+  width: 650px;
+}
+
+/* ── 8. 리저브 매거진 ── */
+.magazine {
+  background: url('../img/reserve_bg_pc.png') center/cover no-repeat;
+  height: 400px;
+}
+
+.magazine .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.magazine .text-box img {
+  margin-bottom: 24px;
+}
+
+.magazine .img-box img {
+  max-height: 380px;
+}
+
+/* ── 9. 매장 찾기 ── */
+.store {
+  background: url('../img/store_bg.jpg') center/cover no-repeat;
+  height: 400px;
+  overflow: hidden;
+}
+
+.store .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.store .img-box {
+  position: relative;
+  width: 500px;
+  height: 100%;
+}
+
+.store .store-img1 {
+  position: absolute;
+  top: 0;
+  left: 40px;
+  width: 360px;
+  border-radius: 50%;
+}
+
+.store .store-img2 {
+  position: absolute;
+  bottom: 20px;
+  left: 240px;
+  width: 220px;
+  border-radius: 50%;
+}
+
+.store .store-deco {
+  position: absolute;
+  bottom: 0;
+  right: -120px;
+  width: 200px;
+}
+
+.store .text-box {
+  width: 440px;
+}
+
+.store .title {
+  font-size: 26px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.store .desc {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: #555;
+}
+
+/* ── 10. 푸터 ── */
+.footer {
+  background-color: #2c2a29;
+  color: #fff;
+  padding: 40px 0 36px;
+  font-size: 12px;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+}
+
+.menu-col h3 {
+  font-size: 14px;
+  margin-bottom: 14px;
+  color: #fff;
+}
+
+.menu-col li {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.menu-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-logo img {
+  width: 14px;
+}
+
+.footer-info {
+  border-top: 1px solid #444;
+  padding-top: 24px;
+  text-align: center;
+}
+
+.policy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.policy .highlight {
+  color: #00b050;
+  font-weight: 700;
+}
+
+.footer-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.footer-btns .btn {
+  padding: 6px 18px;
+  font-size: 12px;
+}
+
+.company-info {
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.copyright {
+  color: #999;
+}
