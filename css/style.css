@@ -422,11 +422,23 @@ img {
 }
 
 .reserve .text-box {
-  margin-left: 180px;
+  margin-left: 140px;
+  text-align: center;
 }
 
 .reserve .text-box img {
+  width: 320px;
   margin-bottom: 24px;
+}
+
+.reserve .text-box .btn {
+  border-color: #b98e4c;
+  color: #b98e4c;
+}
+
+.reserve .text-box .btn:hover {
+  background-color: #b98e4c;
+  color: #fff;
 }
 
 .reserve .img-box img {
