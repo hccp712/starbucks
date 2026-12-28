@@ -421,6 +421,10 @@ img {
   justify-content: space-between;
 }
 
+.reserve .text-box {
+  margin-left: 180px;
+}
+
 .reserve .text-box img {
   margin-bottom: 24px;
 }
