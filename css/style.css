@@ -229,6 +229,19 @@ img {
 
 .hero-drinks img {
   position: absolute;
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hero-drinks .drink1 {
@@ -236,6 +249,7 @@ img {
   left: 30px;
   width: 220px;
   z-index: 2;
+  animation-delay: 0.2s;
 }
 
 .hero-drinks .drink2 {
@@ -243,6 +257,7 @@ img {
   left: 240px;
   width: 210px;
   z-index: 1;
+  animation-delay: 0.5s;
 }
 
 .hero-drinks .drink3 {
@@ -250,6 +265,7 @@ img {
   right: 20px;
   width: 260px;
   z-index: 3;
+  animation-delay: 0.8s;
 }
 
 /* ── 3. 공지사항 & 프로모션 ── */
